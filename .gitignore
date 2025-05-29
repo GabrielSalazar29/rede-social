@@ -1,0 +1,134 @@
+# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
+
+# Gemfile.lock é geralmente versionado, mas se você tiver uma política diferente:
+# Gemfile.lock
+
+# Ignore bundler config.
+/.bundle
+
+# Ignore gems managed by Bundler.
+/vendor/bundle/
+
+# Ignore database configuration (contém senhas)
+/config/database.yml
+/config/credentials.yml.enc
+/config/master.key
+
+# Ignore arquivos de ambiente locais (contêm chaves de API, senhas)
+.env*
+!/.env.example
+!/.env.sample
+
+# Ignore arquivos de log.
+/log/*
+!/log/.keep
+
+# Ignore arquivos temporários.
+/tmp/*
+!/tmp/.keep
+/tmp/pids/*
+!/tmp/pids/.keep
+/tmp/cache/*
+!/tmp/cache/.keep
+/tmp/sockets/*
+!/tmp/sockets/.keep
+
+# Ignore arquivos de storage local (Active Storage).
+/storage/*
+!/storage/.keep
+
+# Ignore assets compilados pelo Webpacker/Shakapacker/Propshaft/Sprockets
+/public/assets
+/public/packs
+/public/packs-test
+.yarn-integrity
+.node_integrity
+.sprockets-manifest-*
+manifest-*.json # Propshaft
+
+# Ignore Node.js dependências.
+/node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+/.yarn/cache
+/.yarn/unplugged
+/.yarn/build-state.yml
+/.yarn/install-state.gz
+.pnp.*
+
+# Ignore arquivos gerados pelo Spring (Rails preloader).
+spring/*.pid
+.spring.pid
+
+# Ignore arquivos de PID e sockets.
+*.pid
+*.sock
+
+# Ignore bancos de dados SQLite.
+*.sqlite3
+*.sqlite3-journal
+
+# Ignore arquivos de documentação gerados.
+/doc/
+/rdoc/
+/coverage/
+/spec/reports/
+
+# Ignore arquivos de sistema operacional.
+# macOS
+.DS_Store
+._*
+.Spotlight-V100
+.Trashes
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Linux
+*~
+
+# Ignore arquivos de configuração de IDEs.
+# VS Code
+.vscode/
+
+# RubyMine/IntelliJ
+.idea/
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# Atom
+.atom/
+
+# Netbeans
+/nbproject/
+
+# Ignore arquivos de dump de banco de dados (se não quiser versioná-los)
+*.dump
+*.sql
+*.bak
+
+# Pry history
+.pry_history
+
+# Byebug history
+.byebug_history
+
+# Bootsnap cache
+/tmp/bootsnap-*
+!/tmp/bootsnap-compile-cache/.keep
+!/tmp/bootsnap-load-path-cache/.keep
+
+# Se estiver usando `dotenv` e não quiser versionar nenhum arquivo .env
+# .env
+
+# Arquivos específicos do Capistrano (se usar para deploy)
+# config/deploy.rb (se contiver segredos, embora geralmente seja versionado)
+# config/deploy/*.rb (idem)
+
+# Arquivos de build específicos
+/public/system
